@@ -1,5 +1,5 @@
 __ 
- ###  Alexa and Siri, Amazon, and Apple’s digital voice assistants are much more than a convenient tool—they are very real applications of artificial intelligence that is increasingly integral to our daily life. They both rely on natural language generation and processing and machine learning, forms of artificial intelligence, to effectively operate and perform better over time.
+ Alexa and Siri, Amazon, and Apple’s digital voice assistants are much more than a convenient tool—they are very real applications of artificial intelligence that is increasingly integral to our daily life. They both rely on natural language generation and processing and machine learning, forms of artificial intelligence, to effectively operate and perform better over time.
 
 #####  **Natural Language Generation and Processing**
 
